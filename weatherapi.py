@@ -71,7 +71,7 @@ class WeatherApp(QWidget):
 
 
     def get_weather(self):
-        api_key="e62ba062959176c73de6f720c0c89fec"
+        api_key="abcedfx"
         city=self.city_input.text()
         url=f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=metric"
 
