@@ -37,4 +37,14 @@ My objective is to establish a strong foundation in programming, problem-solving
 
 ## Featured Projects
 
-A collection of practical applications and programming exercises developed throughout my
+A collection of practical applications and programming exercises developed throughout my learning journey.
+
+## Learning Philosophy
+
+I believe in learning through implementation, experimentation, and independent problem-solving.
+
+Rather than simply studying programming concepts, I aim to apply them to increasingly complex problems and develop practical applications along the way.
+
+---
+
+*An ongoing record of learning, experimentation, and development.*
