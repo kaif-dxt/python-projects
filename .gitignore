@@ -1,13 +1,52 @@
-# Python cache
+# ==========================
+# API KEYS & SECRETS
+# ==========================
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# ==========================
+# PYTHON CACHE
+# ==========================
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Virtual environments
+# ==========================
+# VIRTUAL ENVIRONMENTS
+# ==========================
+venv/
+.venv/
+env/
+
+# ==========================
+# IDE SETTINGS
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# LOGS & TEMPORARY FILES
+# ==========================
+*.log
+*.tmp
+
+# ==========================
+# OPERATING SYSTEM
+# ==========================
+.DS_Store
+Thumbs.db# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
 venv/
 .venv/
 
-# Environment variables
-.env
-
-# VS Code settings
+# VS Code
 .vscode/
